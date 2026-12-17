@@ -1,0 +1,15 @@
+item_no,description,unit,boq_qty,boq_rate
+1.1,Earthwork excavation in all soils incl. disposal up to 50 m,cum,12500,185.0
+1.2,"Filling with approved earth in 150 mm layers, compacted",cum,8200,240.0
+2.1,Granular sub-base (GSB) Grade I,cum,3100,1650.0
+2.2,Wet mix macadam (WMM) 250 mm,cum,2600,2150.0
+3.1,Dense bituminous macadam (DBM) 50 mm,cum,900,9850.0
+3.2,Bituminous concrete (BC) 30 mm,cum,540,11200.0
+4.1,PCC M15 for bedding,cum,420,5450.0
+4.2,RCC M25 for culverts incl. formwork,cum,610,7850.0
+4.3,HYSD steel reinforcement Fe500,MT,72,78500.0
+5.1,Random rubble masonry in CM 1:6 for canal lining,cum,1350,4350.0
+5.2,Cement plaster 12 mm CM 1:4,sqm,6400,265.0
+6.1,"NP3 RCC hume pipe 900 mm dia, laid and jointed",m,340,6150.0
+6.2,Stone pitching for canal slopes,cum,780,2350.0
+7.1,Road marking with hot thermoplastic paint,sqm,1800,620.0

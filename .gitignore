@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+verification_report.xlsx
+.pytest_cache/
